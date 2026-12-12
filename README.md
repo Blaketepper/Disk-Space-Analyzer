@@ -91,4 +91,4 @@ dist/disk_space_analyzer.exe
 
 ## License
 
-This project is open source. Add your preferred license (such as MIT) to the repository before distributing it.
+This project is open source. GPL-3.0 license
